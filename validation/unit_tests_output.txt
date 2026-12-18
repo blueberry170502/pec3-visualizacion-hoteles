@@ -1,0 +1,10 @@
+
+ RUN  v2.1.9 web
+
+ ✓ tests/data.test.ts (15 tests) 32ms
+
+ Test Files  1 passed (1)
+      Tests  15 passed (15)
+   Start at  18:01:59
+   Duration  307ms (transform 96ms, setup 0ms, collect 110ms, tests 32ms, environment 0ms, prepare 42ms)
+

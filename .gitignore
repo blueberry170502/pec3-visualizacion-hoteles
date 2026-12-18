@@ -1,0 +1,15 @@
+# Dependencias y compilaciones locales
+node_modules/
+web/dist/
+*.tsbuildinfo
+__pycache__/
+
+# Copias de trabajo que no deben ir al repositorio
+_to_delete/
+# Originales del enunciado: ya están en data/ y analysis/hotel_bookings_original.R
+/hotel_bookings.csv
+/hotel_bookings.R
+
+# En docs/ solo se publica la memoria
+docs/*
+!docs/01_memoria.pdf

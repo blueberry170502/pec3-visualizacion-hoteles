@@ -1,0 +1,19 @@
+PASA  [escritorio] portada: 37 de 100 azulejos
+PASA  [escritorio] interruptor «Sin duplicados» recalcula la portada  · 28 azulejos, «85.582 reservas analizadas · 27,9 % canceladas»
+PASA  [escritorio] navegación lleva al capítulo  · top=68
+PASA  [escritorio] filtros del mapa de riesgo cambian las celdas  · 9 % | 43 % | 58 %
+PASA  [escritorio] «Ver tabla» muestra la tabla de datos  · 29 filas
+PASA  [escritorio] tooltip al pasar sobre una celda
+PASA  [escritorio] la leyenda oculta/muestra canales  · 5 → 4 series
+PASA  [escritorio] sin desbordamiento horizontal  · 0px
+PASA  [escritorio] sin errores en consola
+PASA  [móvil] portada: 37 de 100 azulejos
+PASA  [móvil] interruptor «Sin duplicados» recalcula la portada  · 28 azulejos, «85.582 reservas analizadas · 27,9 % canceladas»
+PASA  [móvil] filtros del mapa de riesgo cambian las celdas  · 9 % | 43 % | 58 %
+PASA  [móvil] «Ver tabla» muestra la tabla de datos  · 29 filas
+PASA  [móvil] tooltip al pasar sobre una celda
+PASA  [móvil] la leyenda oculta/muestra canales  · 5 → 4 series
+PASA  [móvil] sin desbordamiento horizontal  · 0px
+PASA  [móvil] sin errores en consola
+
+17/17 pruebas superadas

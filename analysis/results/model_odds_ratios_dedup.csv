@@ -1,0 +1,10 @@
+term,or,lo,hi,p
++100 días de antelación,1.832,1.795,1.871,0.0
+Hotel resort (vs. urbano),0.698,0.673,0.724,3.1854751925338932e-81
+Cliente de Portugal (vs. internacional),3.62,3.477,3.768,0.0
+Agencia online (vs. directo),5.064,4.765,5.381,0.0
+Agencia offline (vs. directo),0.595,0.551,0.643,2.2218235167240123e-39
+Grupos (vs. directo),0.558,0.502,0.62,2.2243072243465522e-27
+Empresa (vs. directo),0.705,0.629,0.79,1.8768578913576135e-09
+Al menos una petición especial,0.309,0.298,0.32,0.0
+Cliente repetidor,0.334,0.288,0.387,1.7167986605304417e-48

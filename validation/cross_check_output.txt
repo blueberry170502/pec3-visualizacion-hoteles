@@ -1,0 +1,23 @@
+                                    check           r        json        diff   ok
+                   Reservas tras limpieza 1.17395e+05 117395.0000 0.00000e+00 TRUE
+               Tasa de cancelación global 3.74880e-01      0.3749 2.03203e-05 TRUE
+                        Tasa hotel urbano 4.22236e-01      0.4222 3.61664e-05 TRUE
+                     Tasa no reembolsable 9.93624e-01      0.9936 2.40230e-05 TRUE
+ % cancelaciones que son no reembolsables 3.29319e-01      0.3293 1.90029e-05 TRUE
+           Tasa base sin no reembolsables 2.87095e-01      0.2871 4.51225e-06 TRUE
+                     Tasa 0-7 días (base) 9.19913e-02      0.0920 8.65801e-06 TRUE
+                 Tasa 181-365 días (base) 3.99291e-01      0.3993 8.50202e-06 TRUE
+               Tasa sin peticiones (base) 3.46921e-01      0.3469 2.08211e-05 TRUE
+                  Tasa repetidores (base) 1.46243e-01      0.1462 4.25943e-05 TRUE
+                Perfil frágil: % reservas 7.57035e-02      0.0757 3.48899e-06 TRUE
+                      Perfil frágil: tasa 6.81100e-01      0.6811 1.67031e-07 TRUE
+           Perfil frágil: % cancelaciones 1.79598e-01      0.1796 2.49356e-06 TRUE
+           Mediana días antes de cancelar 3.50000e+01     35.0000 0.00000e+00 TRUE
+            % cancelaciones última semana 1.99112e-01      0.1991 1.23458e-05 TRUE
+                  Reservas sin duplicados 8.55820e+04  85582.0000 0.00000e+00 TRUE
+                      Tasa sin duplicados 2.78540e-01      0.2785 3.98799e-05 TRUE
+                        OR agencia online 6.01575e+00      6.0160 2.47205e-04 TRUE
+                             OR +100 días 1.74769e+00      1.7480 3.11147e-04 TRUE
+                     OR petición especial 2.78941e-01      0.2790 5.91479e-05 TRUE
+
+20/20 comprobaciones coinciden

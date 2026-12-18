@@ -1,0 +1,154 @@
+{
+ "adr_median": {
+  "City Hotel": 100.0,
+  "Resort Hotel": 76.8
+ },
+ "adr_mannwhitney_p": 0.0,
+ "adr_month_resort": {
+  "max": 189.0,
+  "min": 46.0,
+  "ratio": 4.11
+ },
+ "adr_month_city": {
+  "max": 120.0,
+  "min": 80.0,
+  "ratio": 1.5
+ },
+ "lead_all": {
+  "0–7": 0.0969,
+  "8–30": 0.2814,
+  "31–90": 0.3793,
+  "91–180": 0.4487,
+  "181–365": 0.5563,
+  ">365": 0.6798
+ },
+ "lead_base": {
+  "0–7": 0.092,
+  "8–30": 0.2628,
+  "31–90": 0.324,
+  "91–180": 0.3493,
+  "181–365": 0.3993,
+  ">365": 0.2073
+ },
+ "lead_spearman_base": 0.19614045617577724,
+ "assoc_all": {
+  "deposit_type": {
+   "chi2": 27212.5,
+   "p": 0.0,
+   "dof": 2,
+   "cramers_v": 0.4815
+  },
+  "seg": {
+   "chi2": 8376.9,
+   "p": 0.0,
+   "dof": 4,
+   "cramers_v": 0.2671
+  },
+  "hotel": {
+   "chi2": 2231.3,
+   "p": 0.0,
+   "dof": 1,
+   "cramers_v": 0.1379
+  },
+  "local": {
+   "chi2": 14275.1,
+   "p": 0.0,
+   "dof": 2,
+   "cramers_v": 0.3487
+  },
+  "has_request": {
+   "chi2": 8422.6,
+   "p": 0.0,
+   "dof": 1,
+   "cramers_v": 0.2679
+  },
+  "is_repeated_guest": {
+   "chi2": 651.4,
+   "p": 1.0920515754957174e-143,
+   "dof": 1,
+   "cramers_v": 0.0745
+  },
+  "customer_type": {
+   "chi2": 2259.1,
+   "p": 0.0,
+   "dof": 3,
+   "cramers_v": 0.1387
+  },
+  "lead_bucket": {
+   "chi2": 11692.0,
+   "p": 0.0,
+   "dof": 5,
+   "cramers_v": 0.3156
+  }
+ },
+ "assoc_base": {
+  "seg": {
+   "chi2": 4648.1,
+   "p": 0.0,
+   "dof": 4,
+   "cramers_v": 0.2126
+  },
+  "hotel": {
+   "chi2": 403.6,
+   "p": 8.849083509225224e-90,
+   "dof": 1,
+   "cramers_v": 0.0627
+  },
+  "local": {
+   "chi2": 3133.1,
+   "p": 0.0,
+   "dof": 2,
+   "cramers_v": 0.1746
+  },
+  "has_request": {
+   "chi2": 2032.3,
+   "p": 0.0,
+   "dof": 1,
+   "cramers_v": 0.1406
+  },
+  "is_repeated_guest": {
+   "chi2": 320.2,
+   "p": 1.3333857253023857e-71,
+   "dof": 1,
+   "cramers_v": 0.0558
+  },
+  "lead_bucket": {
+   "chi2": 5099.4,
+   "p": 0.0,
+   "dof": 5,
+   "cramers_v": 0.2227
+  }
+ },
+ "room_change": {
+  "changed_rate": 0.0545,
+  "same_rate": 0.4185,
+  "n_changed": 14079
+ },
+ "parking": {
+  "with_rate": 0.0,
+  "n_with": 7304,
+  "without_rate": 0.3998
+ },
+ "previous_cancellations": {
+  "rate": 0.9243,
+  "n": 6391,
+  "share_nonref": 0.5705
+ },
+ "outliers_raw": {
+  "adults_ge5": 16,
+  "adr_le0": 1960,
+  "adr_ge1000": 1,
+  "zero_nights": 715,
+  "children_na": 4,
+  "country_null": 488,
+  "exact_duplicates": 31994
+ },
+ "origin": {
+  "Internacional": 0.2378,
+  "Portugal": 0.5812
+ },
+ "origin_base": {
+  "Internacional": 0.2342,
+  "Portugal": 0.4016
+ }
+}
